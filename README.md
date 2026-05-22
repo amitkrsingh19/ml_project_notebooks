@@ -76,7 +76,7 @@ ML_PROJECTS/
 
 **Amit Kumar Singh**  
 📧 ranjamit1@gmail.com  
-🔗 [LinkedIn](https://linkedin/amit) | [GitHub](https://github.com/amit)
+🔗 [LinkedIn](https://www.linkedin.com/in/amit-kumar-singh-0414ba353/) | [GitHub](https://github.com/amitkrsingh19)
 
 ---
 
