@@ -12,6 +12,7 @@ ML_PROJECTS/
 │   ├── heart-disease.ipynb
 │   ├── neuralnet.ipynb
 │   ├── Neuralnet2.ipynb
+|   ├── LoanPredictor.ipynb
 │   └── wine-quality-test.ipynb
 ├── deep_learning/
 │   ├── autoencoder.ipynb
@@ -34,6 +35,7 @@ ML_PROJECTS/
 |---|---|---|
 | Heart Disease Prediction | Predicts presence of heart disease from clinical features | Logistic Regression, Decision Tree, Random Forest |
 | Wine Quality Test | Classifies wine quality based on physicochemical properties | Classification, Feature Importance, EDA |
+| Loan Predictor | Classifies approval for Loan from given features | EDA , NeuralNetwork with Pytorch |
 | Neural Net (1 & 2) | Feedforward neural network implemented and experimented with | NumPy, Activation Functions, Backpropagation |
 
 ---
